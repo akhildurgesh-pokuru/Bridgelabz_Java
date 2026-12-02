@@ -49,21 +49,21 @@
 | 06-11-2026 | Learnt Advance Spring Boot. Have a grip on spring Security. | None |
 | 07-11-2026 | Learnt global Exception. Solve Concepts on global Exceptions. | None |
 | 11-11-2026 | Completed Logging and Monitoring. Learnt OSWAP Top 10 Security risks. | None |
-| 12-11-2026 | Learned Spring AOP and Spring JPA. | None |
-| 13-11-2026 | Completed the Advanced Spring Boot review and worked on projects. | Faced some challenges implementing multiple Spring Boot concepts together in projects. |
-| 14-11-2026 | Worked on Hospital Management and other projects. | Faced difficulties integrating different modules and managing project dependencies. |
-| 16-11-2026 | Worked on projects and started learning Frontend Development. | None |
-| 17-11-2026 | Learned concepts based on HTML and CSS. | None |
-| 18-11-2026 | Learned concepts based on HTML and CSS. | None |
-| 19-11-2026 | Learned concepts based on HTML and CSS. | None |
-| 20-11-2026 | Learned HTML, CSS, and JavaScript. | None |
-| 21-11-2026 | Learned HTML, CSS, and JavaScript. | Had some confusion regarding JavaScript functions, events, and asynchronous concepts. |
-| 23-11-2026 | Started learning React concepts, including Props, Hooks, State, Virtual DOM, and Components. | None |
-| 24-11-2026 | Learned concepts based on Props, Hooks, Virtual DOM, State, and Components. Practiced these concepts. | None |
-| 25-11-2026 | Learned Conditional Rendering, Bootstrap, and Higher Order Components. | Faced difficulty understanding the use of bootstrap in react |
-| 26-11-2026 | Learned React Table, React Grid, and jQuery Grid concepts. | None |
-| 27-11-2026 | Revised React and worked on the Fundoo Frontend project. | Faced difficulties integrating components and managing state across the application. |
-| 28-11-2026 | Started learning Python and completed the Fundoo Frontend. | Faced initial difficulties adjusting to Python syntax and understanding its differences from JavaScript and Java. |
-| 30-11-2026 | Learned and practiced Python concepts related to Lists, Tuples, and Dictionaries. | Faced difficulties while solving hard-level questions. |
-| 01-12-2026 | Learned and practiced problems on Lists, Tuples, and Dictionaries. Completed questions based on Topics 2 and 3. | None |
-| 02-12-2026 | Learned and practiced problems on Functions and Methods. Completed questions based on Topics 4 and 5. | None |
+| 12-11-2026 | Studied Spring AOP and Spring JPA concepts. | None |
+| 13-11-2026 | Finished the Advanced Spring Boot review and spent time building projects. | Encountered trouble combining several Spring Boot concepts within the same project. |
+| 14-11-2026 | Continued developing the Hospital Management application along with other projects. | Struggled with connecting separate modules and handling project dependencies. |
+| 16-11-2026 | Progressed on ongoing projects and began exploring Frontend Development. | None |
+| 17-11-2026 | Covered fundamental HTML and CSS topics. | None |
+| 18-11-2026 | Continued studying core HTML and CSS concepts. | None |
+| 19-11-2026 | Explored additional HTML and CSS concepts. | None |
+| 20-11-2026 | Studied HTML, CSS, and JavaScript fundamentals. | None |
+| 21-11-2026 | Continued learning HTML, CSS, and JavaScript. | Found JavaScript functions, event handling, and asynchronous behavior confusing. |
+| 23-11-2026 | Began learning React fundamentals such as Components, Props, State, Hooks, and the Virtual DOM. | None |
+| 24-11-2026 | Reviewed and practiced React topics including Components, Props, State, Hooks, and the Virtual DOM. | None |
+| 25-11-2026 | Studied Conditional Rendering, Higher Order Components, and using Bootstrap. | Had trouble figuring out how to use Bootstrap properly inside React. |
+| 26-11-2026 | Explored how React Table, React Grid, and jQuery Grid work. | None |
+| 27-11-2026 | Reviewed React concepts and built features for the Fundoo Frontend application. | Ran into issues connecting components and handling application-wide state. |
+| 28-11-2026 | Wrapped up the Fundoo Frontend project and got started with Python. | Found it tricky at first to adapt to Python syntax and how it differs from Java and JavaScript. |
+| 30-11-2026 | Studied and practiced Python data structures, focusing on Lists, Tuples, and Dictionaries. | Struggled to work through the hard-level practice problems. |
+| 01-12-2026 | Practiced more exercises on Lists, Tuples, and Dictionaries, finishing the questions for Topics 2 and 3. | None |
+| 02-12-2026 | Studied Functions and Methods in Python and completed the practice questions for Topics 4 and 5. | None |
