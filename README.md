@@ -67,3 +67,9 @@
 | 30-11-2026 | Studied and practiced Python data structures, focusing on Lists, Tuples, and Dictionaries. | Struggled to work through the hard-level practice problems. |
 | 01-12-2026 | Practiced more exercises on Lists, Tuples, and Dictionaries, finishing the questions for Topics 2 and 3. | None |
 | 02-12-2026 | Studied Functions and Methods in Python and completed the practice questions for Topics 4 and 5. | None |
+| 03-12-2026 | Reviewed and practiced basic Python concepts including variables, data types, conditional statements, and loops. | None |
+| 04-12-2026 | Studied Python data structures—Lists, Sets, Dictionaries, and Tuples—along with their built-in methods. | Got slightly confused between mutable and immutable behaviors in Tuples, Sets, and Dictionaries. |
+| 05-12-2026 | Learned List Comprehension in Python and solved practice problems using conditional comprehensions. | Faced some difficulty writing nested list comprehensions cleanly. |
+| 07-12-2026 | Started learning Object-Oriented Programming (OOP) in Python, covering classes, objects, constructors (`__init__`), and the `self` parameter. | Took some time getting used to Python's explicit `self` parameter compared to Java's `this` keyword. |
+| 08-12-2026 | Continued Python OOP concepts including inheritance, encapsulation, polymorphism, and abstraction. | None |
+| 09-12-2026 | Learned about Python Modules and Packages, structuring reusable code and managing imports across files. | Ran into minor import path errors when organizing code across nested package folders. |
